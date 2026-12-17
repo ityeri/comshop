@@ -9,7 +9,7 @@ class TailConnector(
     val versionBridge: VersionBridge
 ) {
     val splitter = split3<
-        ComshopCommandNode.LiteralCommandNode, ComshopCommandNode.ArgumentNode<*>, ComshopCommandBlock,
+        ComshopCommandNode.Literal, ComshopCommandNode.Argument<*>, ComshopCommandBlock,
         TaillessBrigadierNode.Literal, TaillessBrigadierNode.Argument, Command<CommandSourceStack>
         >(
         // LiteralCommandNode

@@ -17,16 +17,16 @@ data class ConnectablePair(
 // probably
 val connectablePairInnerPLens = PLens<
     ConnectablePair, BrigadierBuilderTail,
-    Choice3<ComshopCommandNode.LiteralCommandNode, ComshopCommandNode.ArgumentNode<*>, ComshopCommandBlock>,
+    Choice3<ComshopCommandNode.Literal, ComshopCommandNode.Argument<*>, ComshopCommandBlock>,
     Choice3<TaillessBrigadierNode.Literal, TaillessBrigadierNode.Argument, Command<CommandSourceStack>>
     >(
     get = { connectable ->
         when (connectable.headNode) {
-            is ComshopCommandNode.LiteralCommandNode -> {
+            is ComshopCommandNode.Literal -> {
                 Choice3.First(connectable.headNode)
             }
 
-            is ComshopCommandNode.ArgumentNode<*> -> {
+            is ComshopCommandNode.Argument<*> -> {
                 Choice3.Second(connectable.headNode)
             }
 

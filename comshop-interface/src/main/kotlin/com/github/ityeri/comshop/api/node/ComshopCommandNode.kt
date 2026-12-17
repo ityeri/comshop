@@ -12,19 +12,19 @@ typealias ComshopSuggestionProvider = (CommandWritingContext, CommandSourceStack
 typealias ComshopCommandBlock = (ComshopContext) -> CommandResult
 
 sealed class ComshopCommandNode {
-    class LiteralCommandNode(
+    class Literal(
         val name: String,
         val requiresChecker: (CommandSourceStack) -> Boolean = { true },
     ) : ComshopCommandNode()
 
-    class ArgumentNode<T : Any>(
+    class Argument<T : Any>(
         val name: String,
         val argumentType: ComshopArgumentType<T>,
         val requiresChecker: (CommandSourceStack) -> Boolean = { _ -> true },
         val customSuggestionProvider: ComshopSuggestionProvider? = null
     ) : ComshopCommandNode()
 
-    class ExecutionNode(
+    class Execution(
         val commandBlock: ComshopCommandBlock
     ) : ComshopCommandNode()
 }
