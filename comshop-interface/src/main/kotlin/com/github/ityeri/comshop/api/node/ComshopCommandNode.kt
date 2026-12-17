@@ -8,7 +8,7 @@ import com.github.ityeri.comshop.api.argument.SuggestionElement
 import io.papermc.paper.command.brigadier.CommandSourceStack
 
 
-typealias CustomSuggestionProvider = (CommandWritingContext, CommandSourceStack) -> Iterable<SuggestionElement>
+typealias ComshopSuggestionProvider = (CommandWritingContext, CommandSourceStack) -> Iterable<SuggestionElement>
 typealias ComshopCommandBlock = (ComshopContext) -> CommandResult
 
 sealed class ComshopCommandNode {
@@ -21,7 +21,7 @@ sealed class ComshopCommandNode {
         val name: String,
         val argumentType: ComshopArgumentType<T>,
         val requiresChecker: (CommandSourceStack) -> Boolean = { _ -> true },
-        val customSuggestionProvider: CustomSuggestionProvider? = null
+        val customSuggestionProvider: ComshopSuggestionProvider? = null
     ) : ComshopCommandNode()
 
     class ExecutionNode(
