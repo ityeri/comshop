@@ -11,12 +11,14 @@ kotlinxCoroutines = "1.9.0"
 # paper dependency includes brigadier
 # actual paper version is specified at comshop-impl level
 paperGlobal = "1.21.4-R0.1-SNAPSHOT"
+arrow = "2.4.0"
 
 [libraries]
 kotlinGradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
 kotlinxDatetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "kotlinxDatetime" }
 kotlinxSerialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJSON" }
 kotlinxCoroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+arrowCore = { module = "io.arrow-kt:arrow-core", version.ref = "arrow" }
 
 paperGlobal = { group = "io.papermc.paper", name = "paper-api", version.ref = "paperGlobal" }
 
