@@ -1,4 +1,4 @@
-package com.github.ityeri.comshop.ir.converter
+package com.github.ityeri.comshop.core.converter
 
 import com.mojang.brigadier.Command
 import io.papermc.paper.command.brigadier.CommandSourceStack

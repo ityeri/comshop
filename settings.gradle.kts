@@ -13,9 +13,11 @@ dependencyResolutionManagement {
 
 rootProject.name = "comshop"
 
-include("example-plugin")
+include("comshop-core")
 include("comshop-ir")
 include("comshop-front")
 
 include("comshop-impl")
 include("comshop-impl:1.21.10")
+
+include("example-plugin")

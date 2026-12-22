@@ -1,6 +1,6 @@
 package com.github.ityeri.comshop.ir.argument
 
-import com.github.ityeri.comshop.ir.CommandWritingContext
+import com.github.ityeri.comshop.ir.context.CommandWritingContext
 import io.papermc.paper.command.brigadier.CommandSourceStack
 
 

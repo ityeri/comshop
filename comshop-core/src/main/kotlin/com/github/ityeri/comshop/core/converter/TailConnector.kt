@@ -1,4 +1,4 @@
-package com.github.ityeri.comshop.ir.converter
+package com.github.ityeri.comshop.core.converter
 
 import com.github.ityeri.comshop.ir.node.ComshopCommandBlock
 import com.github.ityeri.comshop.ir.node.ComshopCommandNode

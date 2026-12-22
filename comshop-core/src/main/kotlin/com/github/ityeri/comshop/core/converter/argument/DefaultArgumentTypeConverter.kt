@@ -1,4 +1,4 @@
-package com.github.ityeri.comshop.ir.converter.argument
+package com.github.ityeri.comshop.core.converter.argument
 
 import com.github.ityeri.comshop.ir.argument.ComshopArgumentType
 import com.github.ityeri.comshop.ir.argument.ComshopCustomArgumentType

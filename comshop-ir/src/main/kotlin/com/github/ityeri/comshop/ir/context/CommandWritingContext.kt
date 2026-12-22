@@ -1,4 +1,4 @@
-package com.github.ityeri.comshop.ir
+package com.github.ityeri.comshop.ir.context
 
 class CommandWritingContext(val fullInput: String, val start: Int) {
     val remaining: String

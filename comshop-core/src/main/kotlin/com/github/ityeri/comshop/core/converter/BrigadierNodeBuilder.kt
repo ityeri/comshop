@@ -1,4 +1,4 @@
-package com.github.ityeri.comshop.ir.converter
+package com.github.ityeri.comshop.core.converter
 
 import com.mojang.brigadier.Command
 import com.mojang.brigadier.arguments.ArgumentType

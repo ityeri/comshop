@@ -1,4 +1,4 @@
-package com.github.ityeri.comshop.ir
+package com.github.ityeri.comshop.ir.context
 
 enum class CommandResult {
     SUCCESS,
@@ -6,6 +6,6 @@ enum class CommandResult {
     ;
 
     fun toInt(): Int =
-        if (this == CommandResult.SUCCESS) 1
+        if (this == SUCCESS) 1
         else 0
 }

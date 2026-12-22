@@ -1,4 +1,4 @@
-package com.github.ityeri.comshop.ir.entry
+package com.github.ityeri.comshop.core.entry
 
 import com.github.ityeri.comshop.ir.node.ComshopCommandNode
 import com.github.ityeri.comshop.ir.node.StructureNode

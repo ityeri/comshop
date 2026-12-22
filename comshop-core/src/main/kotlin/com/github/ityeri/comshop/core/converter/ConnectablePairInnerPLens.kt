@@ -1,4 +1,4 @@
-package com.github.ityeri.comshop.ir.converter
+package com.github.ityeri.comshop.core.converter
 
 import arrow.optics.PLens
 import com.github.ityeri.comshop.ir.node.ComshopCommandBlock
@@ -30,7 +30,7 @@ val connectablePairInnerPLens = PLens<
                 Choice3.Second(connectable.headNode)
             }
 
-            is ComshopCommandNode.ExecutionNode -> {
+            is ComshopCommandNode.Execution -> {
                 Choice3.Third(connectable.headNode.commandBlock)
             }
         }

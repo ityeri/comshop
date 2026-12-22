@@ -1,7 +1,7 @@
-package com.github.ityeri.comshop.ir.converter.argument
+package com.github.ityeri.comshop.core.converter.argument
 
-import com.github.ityeri.comshop.ir.CommandWritingContext
 import com.github.ityeri.comshop.ir.argument.ComshopCustomArgumentType
+import com.github.ityeri.comshop.ir.context.CommandWritingContext
 import com.github.ityeri.comshop.ir.exception.ComshopCommandException
 import com.mojang.brigadier.StringReader
 import com.mojang.brigadier.arguments.ArgumentType
@@ -32,8 +32,10 @@ class CustomArgumentTypeBridge<T : Any, N : Any>(
                 } else {
                     builder.suggest(
                         suggestionElement.text,
-                        MessageComponentSerializer.message()
-                            .serialize(suggestionElement.tooltipMessage)
+                        suggestionElement.tooltipMessage?.let { it ->
+                            MessageComponentSerializer.message()
+                                .serialize(it)
+                        }
                     )
                 }
             }

@@ -1,6 +1,6 @@
-package com.github.ityeri.comshop.ir.converter
+package com.github.ityeri.comshop.core.converter
 
-import com.github.ityeri.comshop.ir.ComshopContext
+import com.github.ityeri.comshop.ir.context.ComshopContext
 import com.github.ityeri.comshop.ir.exception.ComshopCommandException
 import com.github.ityeri.comshop.ir.node.ComshopCommandBlock
 import com.mojang.brigadier.Command

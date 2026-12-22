@@ -1,10 +1,10 @@
 package com.github.ityeri.comshop.ir.node
 
-import com.github.ityeri.comshop.ir.CommandResult
-import com.github.ityeri.comshop.ir.CommandWritingContext
-import com.github.ityeri.comshop.ir.ComshopContext
 import com.github.ityeri.comshop.ir.argument.ComshopArgumentType
 import com.github.ityeri.comshop.ir.argument.SuggestionElement
+import com.github.ityeri.comshop.ir.context.CommandResult
+import com.github.ityeri.comshop.ir.context.CommandWritingContext
+import com.github.ityeri.comshop.ir.context.ComshopContext
 import io.papermc.paper.command.brigadier.CommandSourceStack
 
 
